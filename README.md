@@ -373,5 +373,3 @@ A useful next step would be to test a second load containing a changed customer 
 - [Databricks bundle documentation](https://docs.databricks.com/aws/en/dev-tools/bundles)
 - [GitHub Mermaid diagram support](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams)
 - [Reconstructed commit history disclosure](COMMIT_HISTORY_NOTE.md)
-
-The existing [`LICENSE`](LICENSE) file retains attribution to the source repository's copyright holder. The reconstructed commits are not a record of the original development dates; see `COMMIT_HISTORY_NOTE.md` for the distinction.
